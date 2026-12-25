@@ -101,7 +101,11 @@
               "value": "qodebites"
             },
             {
-              "label": "وكالة تانية",
+              "label": "خلصناه كفريق",
+              "value": "team"
+            },
+            {
+              "label": "وكالة تانية (جزء من الشغل)",
               "value": "agency"
             },
             {
@@ -128,9 +132,10 @@
         },
         {
           "name": "url",
-          "label": "لينك الموقع",
+          "label": "لينك الموقع (سيبه فاضي لو الموقع مش مفتوح)",
           "widget": "string",
-          "type": "url"
+          "type": "url",
+          "required": false
         },
         {
           "name": "preview",
@@ -226,6 +231,45 @@
             }
           ],
           "collapsed": true
+        },
+        {
+          "name": "updates",
+          "label": "آخر التحديثات",
+          "widget": "list",
+          "fields": [
+            {
+              "name": "date",
+              "label": "التاريخ",
+              "widget": "datetime",
+              "format": "YYYY-MM-DD",
+              "date_format": "YYYY-MM-DD",
+              "time_format": false
+            },
+            {
+              "name": "text",
+              "label": "اللي اتعمل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "source",
+              "label": "المصدر (مش بيظهر للزوار)",
+              "widget": "string"
+            }
+          ],
+          "collapsed": true,
+          "required": false
         },
         {
           "name": "stack",
@@ -2223,6 +2267,78 @@
             {
               "name": "loading",
               "label": "بيحمل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "updates",
+              "label": "آخر التحديثات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "offline_note",
+              "label": "الموقع مش مفتوح دلوقتي أو اتغير بعدها، فالصور من النسخة اللي خلصناها.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "what_we_did",
+              "label": "اللي عملناه",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "team_note",
+              "label": "خلصنا المشروع ده كفريق.",
               "widget": "object",
               "fields": [
                 {
