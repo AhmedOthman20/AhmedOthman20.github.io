@@ -91,6 +91,41 @@
           ]
         },
         {
+          "name": "group",
+          "label": "التصنيف في صفحة كل المشاريع",
+          "widget": "select",
+          "options": [
+            {
+              "label": "ملابس ومجوهرات",
+              "value": "fashion"
+            },
+            {
+              "label": "البيت والديكور",
+              "value": "home"
+            },
+            {
+              "label": "تجميل وصحة",
+              "value": "beauty"
+            },
+            {
+              "label": "شركات وخدمات",
+              "value": "companies"
+            },
+            {
+              "label": "منصات كورسات",
+              "value": "courses"
+            },
+            {
+              "label": "حيوانات أليفة",
+              "value": "pets"
+            },
+            {
+              "label": "إلكترونيات",
+              "value": "tech"
+            }
+          ]
+        },
+        {
           "name": "credit",
           "label": "المشروع تبع مين",
           "widget": "select",
@@ -902,6 +937,221 @@
               ]
             },
             {
+              "name": "skills_title",
+              "label": "عنوان المهارات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "skills",
+              "label": "المهارات",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "العنوان",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "text",
+                  "label": "التفاصيل",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "text"
+                    }
+                  ]
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "education",
+              "label": "التعليم",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "العنوان",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "period",
+                  "label": "الفترة",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "degree",
+                  "label": "الشهادة",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "place",
+                  "label": "الجامعة",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "note",
+                  "label": "التقدير",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "languages",
+                  "label": "اللغات",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "certificates_title",
+              "label": "عنوان الشهادات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "certificates",
+              "label": "الشهادات",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "اسم الشهادة",
+                  "widget": "string"
+                },
+                {
+                  "name": "place",
+                  "label": "الجهة",
+                  "widget": "string"
+                },
+                {
+                  "name": "image",
+                  "label": "صورة الشهادة",
+                  "widget": "image",
+                  "required": false
+                },
+                {
+                  "name": "file",
+                  "label": "ملف الشهادة (PDF)",
+                  "widget": "file",
+                  "required": false
+                }
+              ],
+              "collapsed": true
+            },
+            {
               "name": "image_desktop",
               "label": "صورة الديسكتوب",
               "widget": "image"
@@ -911,6 +1161,173 @@
               "label": "صورة الموبايل (لو فاضية تتعرض صورة الديسكتوب)",
               "widget": "image",
               "required": false
+            }
+          ]
+        },
+        {
+          "name": "services",
+          "label": "الخدمات",
+          "file": "src/content/services.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "العنوان",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+            },
+            {
+              "name": "text",
+              "label": "الوصف",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "items",
+              "label": "الخدمات",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "العنوان",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "text",
+                  "label": "لمين",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "text"
+                    }
+                  ]
+                },
+                {
+                  "name": "get",
+                  "label": "هيستلم إيه",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "projects",
+                  "label": "مشاريع",
+                  "widget": "relation",
+                  "multiple": true,
+                  "collection": "projects",
+                  "value_field": "{{slug}}",
+                  "search_fields": [
+                    "name"
+                  ],
+                  "display_fields": [
+                    "name"
+                  ],
+                  "required": false
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "need_title",
+              "label": "عنوان المطلوب من العميل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "need_text",
+              "label": "وصفه",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "need",
+              "label": "المطلوب من العميل",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
             }
           ]
         },
@@ -1266,7 +1683,7 @@
           "fields": [
             {
               "name": "nav_work",
-              "label": "الأعمال",
+              "label": "كل المشاريع",
               "widget": "object",
               "fields": [
                 {
@@ -1590,7 +2007,7 @@
             },
             {
               "name": "scope_build",
-              "label": "بناء موقع أو متجر",
+              "label": "عملنا الديزاين والموقع كله",
               "widget": "object",
               "fields": [
                 {
@@ -1608,7 +2025,7 @@
             },
             {
               "name": "scope_feature",
-              "label": "إضافات وتحسينات",
+              "label": "اشتغلنا على الموقع",
               "widget": "object",
               "fields": [
                 {
@@ -2473,6 +2890,204 @@
             {
               "name": "career_now",
               "label": "شغلي الحالي",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "fact_since",
+              "label": "ببني مواقع من",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "fact_projects",
+              "label": "مشروع على الموقع ده",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "fact_shopify",
+              "label": "متجر Shopify",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "fact_wordpress",
+              "label": "موقع WordPress",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "see_certificate",
+              "label": "شوف الشهادة",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "you_get",
+              "label": "هتستلم إيه",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "all_services",
+              "label": "كل الخدمات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "by_field",
+              "label": "فلتر بالمجال",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "by_platform",
+              "label": "فلتر بالمنصة",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "all_platforms",
+              "label": "كل المنصات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "no_projects",
+              "label": "مفيش مشاريع بالاختيارين دول مع بعض.",
               "widget": "object",
               "fields": [
                 {
