@@ -1,0 +1,2246 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "AhmedOthman20/portfolio",
+    "branch": "main"
+  },
+  "media_folder": "public/uploads",
+  "public_folder": "/uploads",
+  "output": {
+    "json": {
+      "indent_size": 2
+    }
+  },
+  "collections": [
+    {
+      "name": "projects",
+      "label": "المشاريع",
+      "label_singular": "مشروع",
+      "folder": "src/content/projects",
+      "create": true,
+      "delete": true,
+      "extension": "json",
+      "format": "json",
+      "identifier_field": "name",
+      "slug": "{{name}}",
+      "summary": "{{order}}. {{name}}",
+      "sortable_fields": [
+        "order",
+        "name",
+        "year"
+      ],
+      "media_folder": "/public/projects/{{slug}}",
+      "public_folder": "/projects/{{slug}}",
+      "fields": [
+        {
+          "name": "name",
+          "label": "اسم المشروع",
+          "widget": "string"
+        },
+        {
+          "name": "order",
+          "label": "الترتيب",
+          "widget": "number",
+          "value_type": "int",
+          "default": 50
+        },
+        {
+          "name": "published",
+          "label": "منشور",
+          "widget": "boolean",
+          "default": false,
+          "required": false
+        },
+        {
+          "name": "featured",
+          "label": "يظهر في الرئيسية",
+          "widget": "boolean",
+          "default": false,
+          "required": false
+        },
+        {
+          "name": "platform",
+          "label": "المنصة",
+          "widget": "select",
+          "options": [
+            "Shopify",
+            "WordPress",
+            "Custom"
+          ]
+        },
+        {
+          "name": "year",
+          "label": "السنة",
+          "widget": "string"
+        },
+        {
+          "name": "category",
+          "label": "المجال",
+          "widget": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "string"
+            },
+            {
+              "name": "ar",
+              "label": "العربي",
+              "widget": "string"
+            }
+          ]
+        },
+        {
+          "name": "credit",
+          "label": "المشروع تبع مين",
+          "widget": "select",
+          "default": "qodebites",
+          "options": [
+            {
+              "label": "QodeBites",
+              "value": "qodebites"
+            },
+            {
+              "label": "وكالة تانية",
+              "value": "agency"
+            },
+            {
+              "label": "من غير ذكر",
+              "value": "none"
+            }
+          ]
+        },
+        {
+          "name": "scope",
+          "label": "حجم الشغل",
+          "widget": "select",
+          "default": "feature",
+          "options": [
+            {
+              "label": "بناء كامل",
+              "value": "build"
+            },
+            {
+              "label": "إضافات وتحسينات",
+              "value": "feature"
+            }
+          ]
+        },
+        {
+          "name": "url",
+          "label": "لينك الموقع",
+          "widget": "string",
+          "type": "url"
+        },
+        {
+          "name": "preview",
+          "label": "اللينك ده نسخة عرض مش الموقع الأصلي",
+          "widget": "boolean",
+          "default": false,
+          "required": false
+        },
+        {
+          "name": "caseStudy",
+          "label": "لينك المشروع على موقع QodeBites",
+          "widget": "string",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "accent",
+          "label": "لون المشروع",
+          "widget": "color",
+          "default": "#B93D20"
+        },
+        {
+          "name": "desktop",
+          "label": "صورة الديسكتوب",
+          "widget": "image"
+        },
+        {
+          "name": "mobile",
+          "label": "صورة الموبايل",
+          "widget": "image"
+        },
+        {
+          "name": "full",
+          "label": "الصفحة كاملة",
+          "widget": "image",
+          "required": false
+        },
+        {
+          "name": "summary",
+          "label": "وصف قصير",
+          "widget": "object",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "text"
+            },
+            {
+              "name": "ar",
+              "label": "العربي",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "tasks",
+          "label": "اللي عملته",
+          "widget": "list",
+          "fields": [
+            {
+              "name": "title",
+              "label": "التاسك",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "text",
+              "label": "التفاصيل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "text"
+                }
+              ]
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "name": "stack",
+          "label": "الأدوات",
+          "widget": "list"
+        },
+        {
+          "name": "presentation",
+          "label": "البرزنتيشن (PDF)",
+          "widget": "file",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "pages",
+      "label": "الصفحات",
+      "files": [
+        {
+          "name": "home",
+          "label": "الرئيسية",
+          "file": "src/content/home.json",
+          "fields": [
+            {
+              "name": "sections",
+              "label": "السكاشن: اسحب للترتيب",
+              "widget": "list",
+              "types": [
+                {
+                  "name": "hero",
+                  "label": "الهيرو",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "eyebrow",
+                      "label": "سطر صغير",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "title",
+                      "label": "العنوان",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ],
+                      "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+                    },
+                    {
+                      "name": "text",
+                      "label": "الوصف",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "text"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "text"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "image_desktop",
+                      "label": "صورة الديسكتوب",
+                      "widget": "image"
+                    },
+                    {
+                      "name": "image_mobile",
+                      "label": "صورة الموبايل (لو فاضية تتعرض صورة الديسكتوب)",
+                      "widget": "image",
+                      "required": false
+                    },
+                    {
+                      "name": "chips",
+                      "label": "الكلمات حول الصورة (3)",
+                      "widget": "list",
+                      "max": 3,
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "work",
+                  "label": "المشاريع",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "title",
+                      "label": "العنوان",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ],
+                      "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+                    },
+                    {
+                      "name": "text",
+                      "label": "الوصف",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "text"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "statement",
+                  "label": "جملة كبيرة",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "text",
+                      "label": "الجملة",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "text"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "text"
+                        }
+                      ],
+                      "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+                    }
+                  ]
+                },
+                {
+                  "name": "marquee",
+                  "label": "الشريط المتحرك",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "items",
+                      "label": "الكلمات",
+                      "widget": "list"
+                    }
+                  ]
+                },
+                {
+                  "name": "services",
+                  "label": "الخدمات",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "title",
+                      "label": "العنوان",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ],
+                      "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+                    },
+                    {
+                      "name": "items",
+                      "label": "الخدمات",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "العنوان",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "name": "en",
+                              "label": "English",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "ar",
+                              "label": "العربي",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "text",
+                          "label": "الوصف",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "name": "en",
+                              "label": "English",
+                              "widget": "text"
+                            },
+                            {
+                              "name": "ar",
+                              "label": "العربي",
+                              "widget": "text"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "project",
+                          "label": "صورة من مشروع",
+                          "widget": "relation",
+                          "collection": "projects",
+                          "value_field": "{{slug}}",
+                          "search_fields": [
+                            "name"
+                          ],
+                          "display_fields": [
+                            "name"
+                          ],
+                          "required": false
+                        }
+                      ],
+                      "collapsed": true
+                    }
+                  ]
+                },
+                {
+                  "name": "process",
+                  "label": "خطوات الشغل",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "title",
+                      "label": "العنوان",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ],
+                      "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+                    },
+                    {
+                      "name": "items",
+                      "label": "العناصر",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "العنوان",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "name": "en",
+                              "label": "English",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "ar",
+                              "label": "العربي",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "text",
+                          "label": "الوصف",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "name": "en",
+                              "label": "English",
+                              "widget": "text"
+                            },
+                            {
+                              "name": "ar",
+                              "label": "العربي",
+                              "widget": "text"
+                            }
+                          ]
+                        }
+                      ],
+                      "collapsed": true
+                    }
+                  ]
+                },
+                {
+                  "name": "qodebites",
+                  "label": "QodeBites",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "title",
+                      "label": "العنوان",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "text",
+                      "label": "الوصف",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "text"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "faq",
+                  "label": "الأسئلة",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "title",
+                      "label": "العنوان",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ],
+                      "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+                    },
+                    {
+                      "name": "items",
+                      "label": "الأسئلة",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "q",
+                          "label": "السؤال",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "name": "en",
+                              "label": "English",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "ar",
+                              "label": "العربي",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "a",
+                          "label": "الإجابة",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "name": "en",
+                              "label": "English",
+                              "widget": "text"
+                            },
+                            {
+                              "name": "ar",
+                              "label": "العربي",
+                              "widget": "text"
+                            }
+                          ]
+                        }
+                      ],
+                      "collapsed": true
+                    }
+                  ]
+                },
+                {
+                  "name": "cta",
+                  "label": "دعوة للتواصل",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    },
+                    {
+                      "name": "title",
+                      "label": "العنوان",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ],
+                      "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+                    },
+                    {
+                      "name": "words",
+                      "label": "الكلمات اللي بتتبدل",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "text",
+                      "label": "الوصف",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "text"
+                        },
+                        {
+                          "name": "ar",
+                          "label": "العربي",
+                          "widget": "text"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "about",
+          "label": "عني",
+          "file": "src/content/about.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "العنوان",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+            },
+            {
+              "name": "text",
+              "label": "الفقرات",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "timeline",
+              "label": "السنين",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "year",
+                  "label": "السنة",
+                  "widget": "string"
+                },
+                {
+                  "name": "text",
+                  "label": "الحدث",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "image_desktop",
+              "label": "صورة الديسكتوب",
+              "widget": "image"
+            },
+            {
+              "name": "image_mobile",
+              "label": "صورة الموبايل (لو فاضية تتعرض صورة الديسكتوب)",
+              "widget": "image",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "form",
+          "label": "اختيارات فورم الطلب",
+          "file": "src/content/form.json",
+          "fields": [
+            {
+              "name": "needs",
+              "label": "محتاج إيه",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "times",
+              "label": "الوقت",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "site",
+      "label": "إعدادات الموقع",
+      "files": [
+        {
+          "name": "settings",
+          "label": "البيانات والألوان",
+          "file": "src/content/settings.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "الاسم",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "role",
+              "label": "المسمى",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "description",
+              "label": "وصف جوجل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "email",
+              "label": "الإيميل",
+              "widget": "string"
+            },
+            {
+              "name": "whatsapp",
+              "label": "رقم الواتساب",
+              "widget": "string"
+            },
+            {
+              "name": "linkedin",
+              "label": "لينكدإن",
+              "widget": "string"
+            },
+            {
+              "name": "cv",
+              "label": "ملف الـ CV",
+              "widget": "file"
+            },
+            {
+              "name": "qodebites",
+              "label": "لينك QodeBites",
+              "widget": "string"
+            },
+            {
+              "name": "formEndpoint",
+              "label": "عنوان خدمة الفورم",
+              "widget": "string"
+            },
+            {
+              "name": "formKey",
+              "label": "مفتاح الفورم (Web3Forms Access Key)",
+              "widget": "string",
+              "required": false,
+              "hint": "لو فاضي، الطلبات تتبعت على واتساب"
+            },
+            {
+              "name": "theme",
+              "label": "الشكل الأساسي",
+              "widget": "select",
+              "options": [
+                {
+                  "label": "غامق",
+                  "value": "dark"
+                },
+                {
+                  "label": "فاتح",
+                  "value": "light"
+                }
+              ]
+            },
+            {
+              "name": "animations",
+              "label": "الأنيميشن",
+              "widget": "boolean",
+              "default": true,
+              "required": false
+            },
+            {
+              "name": "intro",
+              "label": "شاشة البداية",
+              "widget": "boolean",
+              "default": true,
+              "required": false
+            },
+            {
+              "name": "colors",
+              "label": "الألوان",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "ink",
+                  "label": "ink",
+                  "widget": "color"
+                },
+                {
+                  "name": "paper",
+                  "label": "paper",
+                  "widget": "color"
+                },
+                {
+                  "name": "sand",
+                  "label": "sand",
+                  "widget": "color"
+                },
+                {
+                  "name": "coral",
+                  "label": "coral",
+                  "widget": "color"
+                },
+                {
+                  "name": "ember",
+                  "label": "ember",
+                  "widget": "color"
+                },
+                {
+                  "name": "sky",
+                  "label": "sky",
+                  "widget": "color"
+                },
+                {
+                  "name": "slate",
+                  "label": "slate",
+                  "widget": "color"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ui",
+          "label": "كلام الأزرار والفورم",
+          "file": "src/content/ui.json",
+          "fields": [
+            {
+              "name": "nav_work",
+              "label": "الأعمال",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "nav_about",
+              "label": "عني",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "nav_services",
+              "label": "الخدمات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "start",
+              "label": "ابدأ مشروعك",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "whatsapp",
+              "label": "كلمني على واتساب",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "menu",
+              "label": "القائمة",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "close",
+              "label": "إغلاق",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "theme",
+              "label": "تبديل الفاتح والغامق",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "skip",
+              "label": "تخطي إلى المحتوى",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "view_project",
+              "label": "شوف المشروع",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "view",
+              "label": "شوف",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "all_work",
+              "label": "كل المشاريع",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "visit",
+              "label": "زيارة الموقع",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "what_i_did",
+              "label": "اللي عملته",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "tools",
+              "label": "الأدوات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "powered",
+              "label": "Powered by QodeBites",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "credit_note",
+              "label": "المشروع ده تبع QodeBites، والقايمة اللي تحت هي اللي عملته فيه.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "agency_note",
+              "label": "المشروع ده مع فريق وكالة، والقايمة اللي تحت هي اللي عملته فيه.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "scope_build",
+              "label": "بناء موقع أو متجر",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "scope_feature",
+              "label": "إضافات وتحسينات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "presentation",
+              "label": "افتح البرزنتيشن",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "next",
+              "label": "المشروع اللي بعده",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "similar",
+              "label": "عايز حاجة شبه دي؟",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "full_page",
+              "label": "الصفحة من أولها",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "all",
+              "label": "الكل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "work_title",
+              "label": "مشاريع حقيقية، و*اللي عملته* في كل واحد.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "cv",
+              "label": "تحميل الـ CV",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "form_title",
+              "label": "قولي *محتاج إيه.*",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "form_intro",
+              "label": "تلات خطوات قصيرة، وبقرأ كل طلب بنفسي.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_need",
+              "label": "محتاج إيه؟",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_details",
+              "label": "شوية تفاصيل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_contact",
+              "label": "أوصلك إزاي؟",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_link",
+              "label": "لينك موقعك الحالي لو موجود",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_message",
+              "label": "إيه اللي عايز يتغير، أو هنبني إيه؟",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_time",
+              "label": "محتاجه إمتى؟",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_budget",
+              "label": "الميزانية التقريبية (اختياري)",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_name",
+              "label": "اسمك",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_reach",
+              "label": "الإيميل أو رقم الواتساب",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_next",
+              "label": "التالي",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_back",
+              "label": "رجوع",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_send",
+              "label": "ابعت الطلب",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_send_wa",
+              "label": "ابعت على واتساب",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_step",
+              "label": "خطوة",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_required",
+              "label": "اكتب دي علشان نكمل.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_pick",
+              "label": "اختار واحدة علشان نكمل.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_done",
+              "label": "طلبك اتبعت.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_done_text",
+              "label": "هرد عليك على وسيلة التواصل اللي كتبتها، وتقدر تكمل معايا على واتساب دلوقتي.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_wa_done",
+              "label": "المفروض واتساب اتفتح.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_wa_text",
+              "label": "دوس إرسال هناك علشان الطلب يوصل. لو ما فتحش، استخدم الزرار اللي تحت.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_error",
+              "label": "الطلب ما اتبعتش. ابعته على واتساب، وإجاباتك محفوظة.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "f_privacy",
+              "label": "بياناتك بتستخدم للرد عليك بس.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "sub_title",
+              "label": "نصايح للمتاجر على إيميلك",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "sub_text",
+              "label": "قصيرة وعملية. رد على أي إيميل علشان توقفها.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "sub_email",
+              "label": "الإيميل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "sub_button",
+              "label": "اشترك",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "sub_done",
+              "label": "تم الاشتراك.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "nf_title",
+              "label": "الصفحة دي مش موجودة.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "nf_text",
+              "label": "ممكن اللينك قديم. المشاريع على بعد ضغطة.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "home",
+              "label": "الرئيسية",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "case_study",
+              "label": "المشروع على موقع QodeBites",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "visit_preview",
+              "label": "افتح نسخة العرض",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "preview_note",
+              "label": "اللينك ده بيفتح نسخة عرض التصميم عند QodeBites، وأنا اللي نفذته كمتجر Shopify.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "loading",
+              "label": "بيحمل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
