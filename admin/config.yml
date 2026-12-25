@@ -656,6 +656,20 @@
                   ]
                 },
                 {
+                  "name": "career",
+                  "label": "مسيرتي (المحتوى من قسم \"مسيرتي\")",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "enabled",
+                      "label": "ظاهر",
+                      "widget": "boolean",
+                      "default": true,
+                      "required": false
+                    }
+                  ]
+                },
+                {
                   "name": "qodebites",
                   "label": "QodeBites",
                   "widget": "object",
@@ -888,18 +902,66 @@
               ]
             },
             {
-              "name": "timeline",
-              "label": "السنين",
-              "widget": "list",
+              "name": "image_desktop",
+              "label": "صورة الديسكتوب",
+              "widget": "image"
+            },
+            {
+              "name": "image_mobile",
+              "label": "صورة الموبايل (لو فاضية تتعرض صورة الديسكتوب)",
+              "widget": "image",
+              "required": false
+            }
+          ]
+        },
+        {
+          "name": "career",
+          "label": "مسيرتي",
+          "file": "src/content/career.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "العنوان",
+              "widget": "object",
               "fields": [
                 {
-                  "name": "year",
-                  "label": "السنة",
+                  "name": "en",
+                  "label": "English",
                   "widget": "string"
                 },
                 {
-                  "name": "text",
-                  "label": "الحدث",
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "hint": "حط الكلمة بين *نجمتين* علشان تتلون"
+            },
+            {
+              "name": "text",
+              "label": "الوصف",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "items",
+              "label": "الشغل",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "period",
+                  "label": "الفترة",
                   "widget": "object",
                   "fields": [
                     {
@@ -913,20 +975,74 @@
                       "widget": "string"
                     }
                   ]
+                },
+                {
+                  "name": "place",
+                  "label": "المكان",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "role",
+                  "label": "الوظيفة",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "text",
+                  "label": "الوصف",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "text"
+                    }
+                  ]
+                },
+                {
+                  "name": "url",
+                  "label": "اللينك",
+                  "widget": "string",
+                  "type": "url",
+                  "required": false
+                },
+                {
+                  "name": "current",
+                  "label": "شغال هنا دلوقتي",
+                  "widget": "boolean",
+                  "default": false,
+                  "required": false
                 }
               ],
               "collapsed": true
-            },
-            {
-              "name": "image_desktop",
-              "label": "صورة الديسكتوب",
-              "widget": "image"
-            },
-            {
-              "name": "image_mobile",
-              "label": "صورة الموبايل (لو فاضية تتعرض صورة الديسكتوب)",
-              "widget": "image",
-              "required": false
             }
           ]
         },
@@ -2339,6 +2455,24 @@
             {
               "name": "team_note",
               "label": "خلصنا المشروع ده كفريق.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "career_now",
+              "label": "شغلي الحالي",
               "widget": "object",
               "fields": [
                 {
