@@ -108,6 +108,10 @@
               "value": "beauty"
             },
             {
+              "label": "أكل ومخبوزات",
+              "value": "food"
+            },
+            {
               "label": "شركات وخدمات",
               "value": "companies"
             },
@@ -160,7 +164,11 @@
               "value": "build"
             },
             {
-              "label": "إضافات وتحسينات",
+              "label": "الديفلوبمنت كله",
+              "value": "dev"
+            },
+            {
+              "label": "جزء من الديفلوبمنت",
               "value": "feature"
             }
           ]
@@ -170,6 +178,13 @@
           "label": "لينك الموقع (سيبه فاضي لو الموقع مش مفتوح)",
           "widget": "string",
           "type": "url",
+          "required": false
+        },
+        {
+          "name": "soon",
+          "label": "لسه مش مفتوح للزوار (بيظهر \"اللينك قريب\" لو مفيش لينك)",
+          "widget": "boolean",
+          "default": false,
           "required": false
         },
         {
@@ -200,7 +215,8 @@
         {
           "name": "mobile",
           "label": "صورة الموبايل",
-          "widget": "image"
+          "widget": "image",
+          "required": false
         },
         {
           "name": "full",
@@ -2007,7 +2023,7 @@
             },
             {
               "name": "scope_build",
-              "label": "عملنا الديزاين والموقع كله",
+              "label": "عملنا الديزاين والديفلوبمنت كله",
               "widget": "object",
               "fields": [
                 {
@@ -2025,7 +2041,7 @@
             },
             {
               "name": "scope_feature",
-              "label": "اشتغلنا على الموقع",
+              "label": "اشتغلنا على الديفلوبمنت",
               "widget": "object",
               "fields": [
                 {
@@ -3088,6 +3104,78 @@
             {
               "name": "no_projects",
               "label": "مفيش مشاريع بالاختيارين دول مع بعض.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "scope_dev",
+              "label": "عملنا الديفلوبمنت كله",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "link_soon",
+              "label": "اللينك قريب",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "soon_note",
+              "label": "النسخة الجديدة لسه مش مفتوحة للزوار، فالصور من النسخة اللي اشتغلنا عليها.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "site_pages",
+              "label": "صفحات من الموقع",
               "widget": "object",
               "fields": [
                 {
