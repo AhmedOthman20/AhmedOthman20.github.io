@@ -170,8 +170,38 @@
             {
               "label": "جزء من الديفلوبمنت",
               "value": "feature"
+            },
+            {
+              "label": "تعديلات وسكاشن",
+              "value": "sections"
+            },
+            {
+              "label": "ترجمة بس",
+              "value": "translate"
+            },
+            {
+              "label": "اشتغلنا على الديفلوبمنت",
+              "value": "work"
+            },
+            {
+              "label": "تيست",
+              "value": "test"
             }
           ]
+        },
+        {
+          "name": "small",
+          "label": "تعديلات بسيطة (تظهر في آخر صفحة المشاريع)",
+          "widget": "boolean",
+          "default": false,
+          "required": false
+        },
+        {
+          "name": "hideScope",
+          "label": "إخفاء سطر حجم الشغل",
+          "widget": "boolean",
+          "default": false,
+          "required": false
         },
         {
           "name": "url",
@@ -183,6 +213,13 @@
         {
           "name": "soon",
           "label": "لسه مش مفتوح للزوار (بيظهر \"اللينك قريب\" لو مفيش لينك)",
+          "widget": "boolean",
+          "default": false,
+          "required": false
+        },
+        {
+          "name": "staging",
+          "label": "اللينك عنوان مؤقت لحد ما الموقع يتنقل على الدومين",
           "widget": "boolean",
           "default": false,
           "required": false
@@ -1987,7 +2024,7 @@
             },
             {
               "name": "credit_note",
-              "label": "المشروع ده تبع QodeBites، والقايمة اللي تحت هي اللي عملته فيه.",
+              "label": "المشروع ده تبع QodeBites وأنا اشتغلت عليه، والقايمة اللي تحت هي اللي عملته فيه.",
               "widget": "object",
               "fields": [
                 {
@@ -2041,7 +2078,7 @@
             },
             {
               "name": "scope_feature",
-              "label": "اشتغلنا على الديفلوبمنت",
+              "label": "عملنا ديفلوبمنت لصفحات من الموقع",
               "widget": "object",
               "fields": [
                 {
@@ -3120,6 +3157,96 @@
               "collapsed": true
             },
             {
+              "name": "scope_sections",
+              "label": "عدلنا في الموقع وعملنا سكاشن",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "scope_translate",
+              "label": "ترجمنا الموقع",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "scope_work",
+              "label": "اشتغلنا على الديفلوبمنت بتاعه",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "scope_test",
+              "label": "عملنا تيست للموقع",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "small_title",
+              "label": "تعديلات وتحسينات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
               "name": "scope_dev",
               "label": "عملنا الديفلوبمنت كله",
               "widget": "object",
@@ -3140,6 +3267,24 @@
             {
               "name": "link_soon",
               "label": "اللينك قريب",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "staging_note",
+              "label": "اللينك ده بيفتح الموقع على عنوان مؤقت لحد ما يتنقل على الدومين بتاعه.",
               "widget": "object",
               "fields": [
                 {
