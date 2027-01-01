@@ -321,6 +321,48 @@
           "collapsed": true
         },
         {
+          "name": "problems",
+          "label": "مشاكل اتحلت (لازم تكون حصلت فعلًا)",
+          "widget": "list",
+          "fields": [
+            {
+              "name": "title",
+              "label": "المشكلة",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "name": "text",
+              "label": "اتحلت إزاي",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "text"
+                }
+              ]
+            }
+          ],
+          "collapsed": true
+        },
+        {
           "name": "updates",
           "label": "آخر التحديثات",
           "widget": "list",
@@ -400,7 +442,7 @@
                     },
                     {
                       "name": "eyebrow",
-                      "label": "سطر صغير",
+                      "label": "سطر صغير ({n} = عدد المشاريع)",
                       "widget": "object",
                       "fields": [
                         {
@@ -2004,40 +2046,6 @@
                   ]
                 },
                 {
-                  "name": "word_1",
-                  "label": "الكلمة الأولى في التايم لاين",
-                  "widget": "object",
-                  "fields": [
-                    {
-                      "name": "en",
-                      "label": "English",
-                      "widget": "string"
-                    },
-                    {
-                      "name": "ar",
-                      "label": "العربي",
-                      "widget": "string"
-                    }
-                  ]
-                },
-                {
-                  "name": "word_2",
-                  "label": "الكلمة التانية",
-                  "widget": "object",
-                  "fields": [
-                    {
-                      "name": "en",
-                      "label": "English",
-                      "widget": "string"
-                    },
-                    {
-                      "name": "ar",
-                      "label": "العربي",
-                      "widget": "string"
-                    }
-                  ]
-                },
-                {
                   "name": "icon",
                   "label": "الأيقونة",
                   "widget": "select",
@@ -2306,6 +2314,16 @@
               "name": "linkedin",
               "label": "لينكدإن",
               "widget": "string"
+            },
+            {
+              "name": "tools",
+              "label": "الأدوات في الفوتر (اللي ليها شعار بيظهر الشعار بس)",
+              "widget": "list",
+              "field": {
+                "name": "tool",
+                "label": "الأداة",
+                "widget": "string"
+              }
             },
             {
               "name": "cv",
@@ -2733,7 +2751,7 @@
             },
             {
               "name": "scope_build",
-              "label": "عملنا الديزاين والديفلوبمنت كله",
+              "label": "عملنا الديفلوبمنت كله",
               "widget": "object",
               "fields": [
                 {
@@ -3632,8 +3650,26 @@
               "collapsed": true
             },
             {
-              "name": "fact_since",
-              "label": "ببني مواقع من",
+              "name": "fact_years_n",
+              "label": "سنتين",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "fact_years",
+              "label": "خبرة في المواقع",
               "widget": "object",
               "fields": [
                 {
@@ -4246,6 +4282,60 @@
             {
               "name": "faq_more",
               "label": "سؤالك مش هنا؟ اسألني على طول.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "foot_text",
+              "label": "سنتين خبرة في بناء متاجر ومواقع أسهل في الشرا، بالعربي والإنجليزي. بتتكلم معايا أنا مباشرة، وبتشوف كل تعديل قبل ما ينزل.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "foot_place",
+              "label": "إسكندرية، مصر. بشتغل مع براندات في مصر والخليج.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "problems",
+              "label": "مشاكل قابلتنا وحليناها",
               "widget": "object",
               "fields": [
                 {
