@@ -184,8 +184,8 @@
               "value": "work"
             },
             {
-              "label": "تيست",
-              "value": "test"
+              "label": "رفع المنتجات",
+              "value": "products"
             }
           ]
         },
@@ -663,6 +663,85 @@
                             "name"
                           ],
                           "required": false
+                        },
+                        {
+                          "name": "icon",
+                          "label": "الأيقونة",
+                          "widget": "select",
+                          "required": false,
+                          "options": [
+                            "bag",
+                            "store",
+                            "cart",
+                            "card",
+                            "tag",
+                            "box",
+                            "truck",
+                            "filter",
+                            "search",
+                            "sliders",
+                            "pages",
+                            "blocks",
+                            "devices",
+                            "image",
+                            "edit",
+                            "type",
+                            "rtl",
+                            "globe",
+                            "form",
+                            "list",
+                            "copy",
+                            "draft",
+                            "download",
+                            "link",
+                            "move",
+                            "broom",
+                            "play",
+                            "cap",
+                            "users",
+                            "calendar",
+                            "clock",
+                            "bolt",
+                            "cup",
+                            "chat",
+                            "rocket",
+                            "motion",
+                            "code",
+                            "wrench",
+                            "building",
+                            "hanger",
+                            "sofa",
+                            "drop",
+                            "cake",
+                            "paw",
+                            "chip",
+                            "heart",
+                            "check",
+                            "dots",
+                            "shopify",
+                            "wordpress",
+                            "figma",
+                            "elementor",
+                            "woocommerce"
+                          ]
+                        },
+                        {
+                          "name": "tags",
+                          "label": "كلمات صغيرة",
+                          "widget": "list",
+                          "required": false,
+                          "fields": [
+                            {
+                              "name": "en",
+                              "label": "English",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "ar",
+                              "label": "العربي",
+                              "widget": "string"
+                            }
+                          ]
                         }
                       ],
                       "collapsed": true
@@ -736,6 +815,67 @@
                               "label": "العربي",
                               "widget": "text"
                             }
+                          ]
+                        },
+                        {
+                          "name": "icon",
+                          "label": "الأيقونة",
+                          "widget": "select",
+                          "required": false,
+                          "options": [
+                            "bag",
+                            "store",
+                            "cart",
+                            "card",
+                            "tag",
+                            "box",
+                            "truck",
+                            "filter",
+                            "search",
+                            "sliders",
+                            "pages",
+                            "blocks",
+                            "devices",
+                            "image",
+                            "edit",
+                            "type",
+                            "rtl",
+                            "globe",
+                            "form",
+                            "list",
+                            "copy",
+                            "draft",
+                            "download",
+                            "link",
+                            "move",
+                            "broom",
+                            "play",
+                            "cap",
+                            "users",
+                            "calendar",
+                            "clock",
+                            "bolt",
+                            "cup",
+                            "chat",
+                            "rocket",
+                            "motion",
+                            "code",
+                            "wrench",
+                            "building",
+                            "hanger",
+                            "sofa",
+                            "drop",
+                            "cake",
+                            "paw",
+                            "chip",
+                            "heart",
+                            "check",
+                            "dots",
+                            "shopify",
+                            "wordpress",
+                            "figma",
+                            "elementor",
+                            "woocommerce"
                           ]
                         }
                       ],
@@ -840,6 +980,67 @@
                       "label": "الأسئلة",
                       "widget": "list",
                       "fields": [
+                        {
+                          "name": "icon",
+                          "label": "الأيقونة",
+                          "widget": "select",
+                          "required": false,
+                          "options": [
+                            "bag",
+                            "store",
+                            "cart",
+                            "card",
+                            "tag",
+                            "box",
+                            "truck",
+                            "filter",
+                            "search",
+                            "sliders",
+                            "pages",
+                            "blocks",
+                            "devices",
+                            "image",
+                            "edit",
+                            "type",
+                            "rtl",
+                            "globe",
+                            "form",
+                            "list",
+                            "copy",
+                            "draft",
+                            "download",
+                            "link",
+                            "move",
+                            "broom",
+                            "play",
+                            "cap",
+                            "users",
+                            "calendar",
+                            "clock",
+                            "bolt",
+                            "cup",
+                            "chat",
+                            "rocket",
+                            "motion",
+                            "code",
+                            "wrench",
+                            "building",
+                            "hanger",
+                            "sofa",
+                            "drop",
+                            "cake",
+                            "paw",
+                            "chip",
+                            "heart",
+                            "check",
+                            "dots",
+                            "shopify",
+                            "wordpress",
+                            "figma",
+                            "elementor",
+                            "woocommerce"
+                          ]
+                        },
                         {
                           "name": "q",
                           "label": "السؤال",
@@ -1029,19 +1230,141 @@
                   ]
                 },
                 {
-                  "name": "text",
-                  "label": "التفاصيل",
-                  "widget": "object",
+                  "name": "icon",
+                  "label": "الأيقونة",
+                  "widget": "select",
+                  "required": false,
+                  "options": [
+                    "bag",
+                    "store",
+                    "cart",
+                    "card",
+                    "tag",
+                    "box",
+                    "truck",
+                    "filter",
+                    "search",
+                    "sliders",
+                    "pages",
+                    "blocks",
+                    "devices",
+                    "image",
+                    "edit",
+                    "type",
+                    "rtl",
+                    "globe",
+                    "form",
+                    "list",
+                    "copy",
+                    "draft",
+                    "download",
+                    "link",
+                    "move",
+                    "broom",
+                    "play",
+                    "cap",
+                    "users",
+                    "calendar",
+                    "clock",
+                    "bolt",
+                    "cup",
+                    "chat",
+                    "rocket",
+                    "motion",
+                    "code",
+                    "wrench",
+                    "building",
+                    "hanger",
+                    "sofa",
+                    "drop",
+                    "cake",
+                    "paw",
+                    "chip",
+                    "heart",
+                    "check",
+                    "dots",
+                    "shopify",
+                    "wordpress",
+                    "figma",
+                    "elementor",
+                    "woocommerce"
+                  ]
+                },
+                {
+                  "name": "tools",
+                  "label": "الأدوات (اللي ليها شعار بيظهر الشعار بس)",
+                  "widget": "list",
                   "fields": [
                     {
                       "name": "en",
                       "label": "English",
-                      "widget": "text"
+                      "widget": "string"
                     },
                     {
                       "name": "ar",
                       "label": "العربي",
-                      "widget": "text"
+                      "widget": "string"
+                    },
+                    {
+                      "name": "icon",
+                      "label": "الأيقونة",
+                      "widget": "select",
+                      "required": false,
+                      "options": [
+                        "bag",
+                        "store",
+                        "cart",
+                        "card",
+                        "tag",
+                        "box",
+                        "truck",
+                        "filter",
+                        "search",
+                        "sliders",
+                        "pages",
+                        "blocks",
+                        "devices",
+                        "image",
+                        "edit",
+                        "type",
+                        "rtl",
+                        "globe",
+                        "form",
+                        "list",
+                        "copy",
+                        "draft",
+                        "download",
+                        "link",
+                        "move",
+                        "broom",
+                        "play",
+                        "cap",
+                        "users",
+                        "calendar",
+                        "clock",
+                        "bolt",
+                        "cup",
+                        "chat",
+                        "rocket",
+                        "motion",
+                        "code",
+                        "wrench",
+                        "building",
+                        "hanger",
+                        "sofa",
+                        "drop",
+                        "cake",
+                        "paw",
+                        "chip",
+                        "heart",
+                        "check",
+                        "dots",
+                        "shopify",
+                        "wordpress",
+                        "figma",
+                        "elementor",
+                        "woocommerce"
+                      ]
                     }
                   ]
                 }
@@ -1280,6 +1603,67 @@
                   ]
                 },
                 {
+                  "name": "icon",
+                  "label": "الأيقونة",
+                  "widget": "select",
+                  "required": false,
+                  "options": [
+                    "bag",
+                    "store",
+                    "cart",
+                    "card",
+                    "tag",
+                    "box",
+                    "truck",
+                    "filter",
+                    "search",
+                    "sliders",
+                    "pages",
+                    "blocks",
+                    "devices",
+                    "image",
+                    "edit",
+                    "type",
+                    "rtl",
+                    "globe",
+                    "form",
+                    "list",
+                    "copy",
+                    "draft",
+                    "download",
+                    "link",
+                    "move",
+                    "broom",
+                    "play",
+                    "cap",
+                    "users",
+                    "calendar",
+                    "clock",
+                    "bolt",
+                    "cup",
+                    "chat",
+                    "rocket",
+                    "motion",
+                    "code",
+                    "wrench",
+                    "building",
+                    "hanger",
+                    "sofa",
+                    "drop",
+                    "cake",
+                    "paw",
+                    "chip",
+                    "heart",
+                    "check",
+                    "dots",
+                    "shopify",
+                    "wordpress",
+                    "figma",
+                    "elementor",
+                    "woocommerce"
+                  ]
+                },
+                {
                   "name": "text",
                   "label": "لمين",
                   "widget": "object",
@@ -1310,6 +1694,67 @@
                       "name": "ar",
                       "label": "العربي",
                       "widget": "string"
+                    },
+                    {
+                      "name": "icon",
+                      "label": "الأيقونة",
+                      "widget": "select",
+                      "required": false,
+                      "options": [
+                        "bag",
+                        "store",
+                        "cart",
+                        "card",
+                        "tag",
+                        "box",
+                        "truck",
+                        "filter",
+                        "search",
+                        "sliders",
+                        "pages",
+                        "blocks",
+                        "devices",
+                        "image",
+                        "edit",
+                        "type",
+                        "rtl",
+                        "globe",
+                        "form",
+                        "list",
+                        "copy",
+                        "draft",
+                        "download",
+                        "link",
+                        "move",
+                        "broom",
+                        "play",
+                        "cap",
+                        "users",
+                        "calendar",
+                        "clock",
+                        "bolt",
+                        "cup",
+                        "chat",
+                        "rocket",
+                        "motion",
+                        "code",
+                        "wrench",
+                        "building",
+                        "hanger",
+                        "sofa",
+                        "drop",
+                        "cake",
+                        "paw",
+                        "chip",
+                        "heart",
+                        "check",
+                        "dots",
+                        "shopify",
+                        "wordpress",
+                        "figma",
+                        "elementor",
+                        "woocommerce"
+                      ]
                     }
                   ]
                 },
@@ -1379,6 +1824,67 @@
                   "name": "ar",
                   "label": "العربي",
                   "widget": "string"
+                },
+                {
+                  "name": "icon",
+                  "label": "الأيقونة",
+                  "widget": "select",
+                  "required": false,
+                  "options": [
+                    "bag",
+                    "store",
+                    "cart",
+                    "card",
+                    "tag",
+                    "box",
+                    "truck",
+                    "filter",
+                    "search",
+                    "sliders",
+                    "pages",
+                    "blocks",
+                    "devices",
+                    "image",
+                    "edit",
+                    "type",
+                    "rtl",
+                    "globe",
+                    "form",
+                    "list",
+                    "copy",
+                    "draft",
+                    "download",
+                    "link",
+                    "move",
+                    "broom",
+                    "play",
+                    "cap",
+                    "users",
+                    "calendar",
+                    "clock",
+                    "bolt",
+                    "cup",
+                    "chat",
+                    "rocket",
+                    "motion",
+                    "code",
+                    "wrench",
+                    "building",
+                    "hanger",
+                    "sofa",
+                    "drop",
+                    "cake",
+                    "paw",
+                    "chip",
+                    "heart",
+                    "check",
+                    "dots",
+                    "shopify",
+                    "wordpress",
+                    "figma",
+                    "elementor",
+                    "woocommerce"
+                  ]
                 }
               ]
             }
@@ -1498,6 +2004,51 @@
                   ]
                 },
                 {
+                  "name": "word_1",
+                  "label": "الكلمة الأولى في التايم لاين",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "word_2",
+                  "label": "الكلمة التانية",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "ar",
+                      "label": "العربي",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "icon",
+                  "label": "الأيقونة",
+                  "widget": "select",
+                  "options": [
+                    "code",
+                    "elementor",
+                    "shopify",
+                    "wordpress"
+                  ]
+                },
+                {
                   "name": "url",
                   "label": "اللينك",
                   "widget": "string",
@@ -1535,6 +2086,67 @@
                   "name": "ar",
                   "label": "العربي",
                   "widget": "string"
+                },
+                {
+                  "name": "icon",
+                  "label": "الأيقونة",
+                  "widget": "select",
+                  "required": false,
+                  "options": [
+                    "bag",
+                    "store",
+                    "cart",
+                    "card",
+                    "tag",
+                    "box",
+                    "truck",
+                    "filter",
+                    "search",
+                    "sliders",
+                    "pages",
+                    "blocks",
+                    "devices",
+                    "image",
+                    "edit",
+                    "type",
+                    "rtl",
+                    "globe",
+                    "form",
+                    "list",
+                    "copy",
+                    "draft",
+                    "download",
+                    "link",
+                    "move",
+                    "broom",
+                    "play",
+                    "cap",
+                    "users",
+                    "calendar",
+                    "clock",
+                    "bolt",
+                    "cup",
+                    "chat",
+                    "rocket",
+                    "motion",
+                    "code",
+                    "wrench",
+                    "building",
+                    "hanger",
+                    "sofa",
+                    "drop",
+                    "cake",
+                    "paw",
+                    "chip",
+                    "heart",
+                    "check",
+                    "dots",
+                    "shopify",
+                    "wordpress",
+                    "figma",
+                    "elementor",
+                    "woocommerce"
+                  ]
                 }
               ]
             },
@@ -1552,6 +2164,67 @@
                   "name": "ar",
                   "label": "العربي",
                   "widget": "string"
+                },
+                {
+                  "name": "icon",
+                  "label": "الأيقونة",
+                  "widget": "select",
+                  "required": false,
+                  "options": [
+                    "bag",
+                    "store",
+                    "cart",
+                    "card",
+                    "tag",
+                    "box",
+                    "truck",
+                    "filter",
+                    "search",
+                    "sliders",
+                    "pages",
+                    "blocks",
+                    "devices",
+                    "image",
+                    "edit",
+                    "type",
+                    "rtl",
+                    "globe",
+                    "form",
+                    "list",
+                    "copy",
+                    "draft",
+                    "download",
+                    "link",
+                    "move",
+                    "broom",
+                    "play",
+                    "cap",
+                    "users",
+                    "calendar",
+                    "clock",
+                    "bolt",
+                    "cup",
+                    "chat",
+                    "rocket",
+                    "motion",
+                    "code",
+                    "wrench",
+                    "building",
+                    "hanger",
+                    "sofa",
+                    "drop",
+                    "cake",
+                    "paw",
+                    "chip",
+                    "heart",
+                    "check",
+                    "dots",
+                    "shopify",
+                    "wordpress",
+                    "figma",
+                    "elementor",
+                    "woocommerce"
+                  ]
                 }
               ]
             }
@@ -3211,24 +3884,6 @@
               "collapsed": true
             },
             {
-              "name": "scope_test",
-              "label": "عملنا تيست للموقع",
-              "widget": "object",
-              "fields": [
-                {
-                  "name": "en",
-                  "label": "English",
-                  "widget": "string"
-                },
-                {
-                  "name": "ar",
-                  "label": "العربي",
-                  "widget": "string"
-                }
-              ],
-              "collapsed": true
-            },
-            {
               "name": "small_title",
               "label": "تعديلات وتحسينات",
               "widget": "object",
@@ -3321,6 +3976,276 @@
             {
               "name": "site_pages",
               "label": "صفحات من الموقع",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "scope_products",
+              "label": "رفعنا المنتجات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "foot_pages",
+              "label": "الصفحات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "foot_reach",
+              "label": "تواصل",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "foot_tools",
+              "label": "الأدوات",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "foot_work",
+              "label": "مشاريع مختارة",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "back_top",
+              "label": "لفوق",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "work_seo",
+              "label": "مشاريع Shopify وWordPress",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "work_desc",
+              "label": "متاجر Shopify ومواقع WordPress اشتغل عليها أحمد عثمان، مع صور كل مشروع وقايمة اللي اتعمل فيه.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "services_seo",
+              "label": "خدمات Shopify وWordPress",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "about_seo",
+              "label": "عني: مطور Shopify وWordPress في مصر",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "about_desc",
+              "label": "أحمد عثمان، مطور Shopify وWordPress من إسكندرية: الخبرة والمهارات والتعليم والشهادات.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "start_desc",
+              "label": "قول لأحمد عثمان محتاج إيه في متجر Shopify أو موقع WordPress بتاعك في تلات خطوات قصيرة.",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "tab_work",
+              "label": "المشاريع",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "tab_start",
+              "label": "ابدأ مشروعك",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                },
+                {
+                  "name": "ar",
+                  "label": "العربي",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true
+            },
+            {
+              "name": "faq_more",
+              "label": "سؤالك مش هنا؟ اسألني على طول.",
               "widget": "object",
               "fields": [
                 {
